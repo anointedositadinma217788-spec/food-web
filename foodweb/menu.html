@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu - FoodWeb</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="particles"></div>
+
+  <nav class="navbar">
+    <a href="index.html" class="logo">
+      <span class="cake-icon">🎂</span>
+      Food<span>Web</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="menu.html" class="active">Menu</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="delivery.html">Delivery</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <section class="section" style="padding-top: 140px;">
+    <h1 class="section-title reveal"><span class="emoji">🍽️</span> Our Menu</h1>
+    <p class="section-subtitle reveal">Something delicious for everyone!</p>
+
+    <div class="menu-categories reveal">
+      <button class="category-btn active" data-category="all">All</button>
+      <button class="category-btn" data-category="pizza">🍕 Pizza</button>
+      <button class="category-btn" data-category="burgers">🍔 Burgers</button>
+      <button class="category-btn" data-category="sushi">🍣 Sushi</button>
+      <button class="category-btn" data-category="salads">🥗 Salads</button>
+      <button class="category-btn" data-category="desserts">🍰 Desserts</button>
+      <button class="category-btn" data-category="drinks">🥤 Drinks</button>
+    </div>
+
+    <div class="menu-grid">
+      <!-- PIZZA -->
+      <div class="menu-item reveal" data-category="pizza">
+        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=200&h=200&fit=crop" alt="Farmhouse Pizza" class="menu-item-img">
+        <div class="menu-item-info">
+          <h4>Farmhouse Pizza</h4>
+          <p>Fresh veggies, mozzarella, tomato sauce</p>
+          <span class="menu-item-price">$12.99</span>
+        </div>
+      </div>
+      <div class="menu-item reveal" data-category="pizza">
+        <img src="https://images.unsplash.com/photo-1628840042765-356cda07504e?w=200&h=200&fit=crop" alt="Pepperoni Classic" class="menu-item-img">
+        <div class="menu-item-info">
+          <h4>Pepperoni Classic</h4>
+          <p>Loaded pepperoni, cheese blend, marinara</p>
+          <span class="menu-item-price">$13.99</span>
+        </div>
+      </div>
+      <div class="menu-item reveal" data-category="pizza">
+        <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=200&h=200&fit=crop" alt="Margherita" class="menu-item-img">
+        <div class="menu-item-info">
+          <h4>Margherita</h4>
+          <p>Fresh basil, mozzarella, cherry tomatoes</p>
+          <span class="menu-item-price">$11.99</span>
+        </div>
+      </div>
+
+      <!-- BURGERS -->
+      <div class="menu-item reveal" data-category="burgers">
+        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=200&h=200&fit=crop" alt="Classic Burger" class="menu-item-img">
+        <div class="menu-item-info">
+          <h4>Classic Burger</h4>
+          <p>Beef patty, lettuce, tomato, special sauce</p>
+          <span class="menu-item-price">$9.99</span>
+        </div>
+      </div>
+      <div class="menu-item reveal" data-category="burgers">
+        <img src="https://images.unsplash.com/photo-1553979459-d2229ba7433b?w=200&h=200&fit=crop" alt="Cheese Burger Deluxe" class="menu-item-img">
+        <div class="menu-item-info">
+          <h4>Cheese Burger Deluxe</h4>
+          <p>Double cheese, bacon, pickles, onions</p>
+          <span class="menu-item-price">$12.99</span>
+        </div>
+      </div>
+      <div class="menu-item reveal" data-category="burgers">
+        <img src="https://images.unsplash.com/photo-1520072959219-c595dc870360?w=200&h=200&fit=crop" alt="Veggie Burger" class="menu-item-img">
+        <div class="menu-item-info">
+          <h4>Veggie Burger</h4>
+          <p>Plant-based patty, avocado, sprouts</p>
+          <span class="menu-item-price">$10.99</span>
+        </div>
+      </div>
+
+      <!-- SUSHI -->
+      <div class="menu-item reveal" data-category="sushi">
+        <img src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?w=200&h=200&fit=crop" alt="California Roll" class="menu-item-img">
+        <div class="menu-item-info">
+          <h4>California Roll</h4>
+          <p>Crab, avocado, cucumber, sesame seeds</p>
+          <span class="menu-item-price">$14.99</span>
+        </div>
+      </div>
+      <div class="menu-item reveal" data-category="sushi">
+        <img src="https://images.unsplash.com/photo-1617196034796-73dfa7b1fd56?w=200&h=200&fit=crop" alt="Salmon Nigiri" class="menu-item-img">
+        <div class="menu-item-info">
+          <h4>Salmon Nigiri (6pc)</h4>
+          <p>Fresh salmon over seasoned rice</p>
+          <span class="menu-item-price">$16.99</span>
+        </div>
+      </div>
+      <div class="menu-item reveal" data-category="sushi">
+        <img src="https://images.unsplash.com/photo-1617196035098-ddf3a8718213?w=200&h=200&fit=crop" alt="Dragon Roll" class="menu-item-img">
+        <div class="menu-item-info">
+          <h4>Dragon Roll</h4>
+          <p>Eel, avocado, shrimp tempura, unagi sauce</p>
+          <span class="menu-item-price">$18.99</span>
+        </div>
+      </div>
+
+      <!-- SALADS -->
+      <div class="menu-item reveal" data-category="salads">
+        <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=200&h=200&fit=crop" alt="Garden Fresh Salad" class="menu-item-img">
+        <div class="menu-item-info">
+          <h4>Garden Fresh Salad</h4>
+          <p>Mixed greens, avocado, cherry tomatoes</p>
+          <span class="menu-item-price">$8.99</span>
+        </div>
+      </div>
+      <div class="menu-item reveal" data-category="salads">
+        <img src="https://images.unsplash.com/photo-1550304943-4f24f54ddde9?w=200&h=200&fit=crop" alt="Caesar Salad" class="menu-item-img">
+        <div class="menu-item-info">
+          <h4>Caesar Salad</h4>
+          <p>Romaine, parmesan, croutons, caesar dressing</p>
+          <span class="menu-item-price">$9.99</span>
+        </div>
+      </div>
+      <div class="menu-item reveal" data-category="salads">
+        <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=200&h=200&fit=crop" alt="Mediterranean Bowl" class="menu-item-img">
+        <div class="menu-item-info">
+          <h4>Mediterranean Bowl</h4>
+          <p>Quinoa, feta, olives, cucumber, hummus</p>
+          <span class="menu-item-price">$11.99</span>
+        </div>
+      </div>
+
+      <!-- DESSERTS -->
+      <div class="menu-item reveal" data-category="desserts">
+        <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=200&h=200&fit=crop" alt="Chocolate Lava Cake" class="menu-item-img">
+        <div class="menu-item-info">
+          <h4>Chocolate Lava Cake</h4>
+          <p>Warm molten chocolate center, vanilla ice cream</p>
+          <span class="menu-item-price">$7.99</span>
+        </div>
+      </div>
+      <div class="menu-item reveal" data-category="desserts">
+        <img src="https://images.unsplash.com/photo-1587668178277-295251f900ce?w=200&h=200&fit=crop" alt="Vanilla Cupcake" class="menu-item-img">
+        <div class="menu-item-info">
+          <h4>Vanilla Cupcake</h4>
+          <p>Fluffy vanilla cake with buttercream frosting</p>
+          <span class="menu-item-price">$4.99</span>
+        </div>
+      </div>
+      <div class="menu-item reveal" data-category="desserts">
+        <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?w=200&h=200&fit=crop" alt="Glazed Donut" class="menu-item-img">
+        <div class="menu-item-info">
+          <h4>Glazed Donut</h4>
+          <p>Classic glazed donut, fresh daily</p>
+          <span class="menu-item-price">$3.99</span>
+        </div>
+      </div>
+
+      <!-- DRINKS -->
+      <div class="menu-item reveal" data-category="drinks">
+        <img src="https://images.unsplash.com/photo-1621263764928-df1444c5e859?w=200&h=200&fit=crop" alt="Fresh Lemonade" class="menu-item-img">
+        <div class="menu-item-info">
+          <h4>Fresh Lemonade</h4>
+          <p>Hand-squeezed lemons, mint, ice</p>
+          <span class="menu-item-price">$3.99</span>
+        </div>
+      </div>
+      <div class="menu-item reveal" data-category="drinks">
+        <img src="https://images.unsplash.com/photo-1505252585461-04db1eb84625?w=200&h=200&fit=crop" alt="Berry Smoothie" class="menu-item-img">
+        <div class="menu-item-info">
+          <h4>Berry Smoothie</h4>
+          <p>Mixed berries, banana, yogurt</p>
+          <span class="menu-item-price">$5.99</span>
+        </div>
+      </div>
+      <div class="menu-item reveal" data-category="drinks">
+        <img src="https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?w=200&h=200&fit=crop" alt="Iced Coffee" class="menu-item-img">
+        <div class="menu-item-info">
+          <h4>Iced Coffee</h4>
+          <p>Cold brew, vanilla, cream, ice</p>
+          <span class="menu-item-price">$4.49</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>🎂 FoodWeb</h3>
+        <p>Making families happy with delicious food since 2020.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="delivery.html">Delivery</a></li>
+          <li><a href="contact.html">Catering</a></li>
+          <li><a href="contact.html">Events</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+1234567890">📞 (123) 456-7890</a></li>
+          <li><a href="mailto:hello@foodweb.com">📧 hello@foodweb.com</a></li>
+          <li><a href="#">📍 123 Foodie Lane</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 FoodWeb. Made with ❤️ and lots of 🍰</p>
+    </div>
+  </footer>
+
+  <button class="scroll-top">⬆️</button>
+  <script src="js/main.js"></script>
+</body>
+</html>
